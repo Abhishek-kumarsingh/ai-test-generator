@@ -1,0 +1,76 @@
+/* Use VS Code CSS Variables for theme consistency! */
+:root {
+    --vscode-font-family: var(--vscode-editor-font-family, var(--vscode-font-family, Arial, sans-serif));
+    --vscode-font-size: var(--vscode-editor-font-size, 13px);
+    --vscode-foreground: var(--vscode-editor-foreground, #cccccc);
+    --vscode-background: var(--vscode-editor-background, #1e1e1e);
+    --vscode-button-background: var(--vscode-button-background, #0e639c);
+    --vscode-button-foreground: var(--vscode-button-foreground, #ffffff);
+    --vscode-input-background: var(--vscode-input-background, #3c3c3c);
+    --vscode-input-border: var(--vscode-input-border, #3c3c3c);
+    --vscode-border: var(--vscode-panel-border, var(--vscode-contrast-border, #444444));
+    --vscode-error-foreground: var(--vscode-errorForeground, #f48771);
+}
+
+body {
+    font-family: var(--vscode-font-family);
+    font-size: var(--vscode-font-size);
+    color: var(--vscode-foreground);
+    background-color: var(--vscode-background);
+    padding: 10px 20px;
+    margin: 0;
+    overflow-y: auto; /* Allow scrolling */
+}
+
+h1, h2, h3 {
+    border-bottom: 1px solid var(--vscode-border);
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+button {
+    background-color: var(--vscode-button-background);
+    color: var(--vscode-button-foreground);
+    border: none;
+    padding: 8px 15px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-family: var(--vscode-font-family);
+    font-size: var(--vscode-font-size);
+    margin-right: 10px;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+input[type="text"],
+textarea {
+    background-color: var(--vscode-input-background);
+    color: var(--vscode-foreground);
+    border: 1px solid var(--vscode-input-border);
+    padding: 8px;
+    border-radius: 3px;
+    font-family: var(--vscode-font-family);
+    font-size: var(--vscode-font-size);
+    width: 95%; /* Adjust as needed */
+    margin-bottom: 10px;
+}
+
+textarea {
+    min-height: 80px;
+}
+
+.error-message {
+    color: var(--vscode-error-foreground);
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+/* Example specific styles */
+.result-section {
+    margin-top: 20px;
+    border: 1px solid var(--vscode-border);
+    padding: 15px;
+    border-radius: 4px;
+}

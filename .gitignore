@@ -1,0 +1,21 @@
+# Dependencies
+node_modules
+
+# Build output
+dist
+out
+
+# VS Code settings specific to this workspace
+.vscode-test/
+*.vsix
+
+# Test results
+coverage/
+*.log
+
+# Environment variables
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
